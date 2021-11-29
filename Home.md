@@ -22,14 +22,14 @@ Simplified aug, x-ent.
 Loss/accuracy file: x-ent_aug.txt
 
 ##### Calibration
-![JEM](https://github.com/chrissweet/JEM_CRS/blob/main/experiment_output/images/calibration_with_aug_train_b.png)
+![JEM](https://github.com/Crane-Stat-Analysis-Measurement-of-NN/JEM/blob/master/experiment_output/images/calibration_with_aug_train_b.png)
 
 ##### OOD
 px 0.9627, py 0.9248, pxg 0.0548
 
 ##### Histogram
 SVHN (10622.421583874988, 3215.20632438599), CFAR10 (9619.654010811386, 2322.3337592510443)
-![JEM](https://github.com/chrissweet/JEM_CRS/blob/main/experiment_output/images/Hist_energy_CFAR10_SVHN_with-aug_x-ent.png)
+![JEM](https://github.com/Crane-Stat-Analysis-Measurement-of-NN/JEM/blob/master/experiment_output/images/Hist_energy_CFAR10_SVHN_with-aug_x-ent.png)
 
 #### energy_with_aug
 ##### Info
@@ -37,7 +37,7 @@ Simplified aug, energy.
 Loss/accuracy file: max-ent_aug.txt
 
 ##### Calibration
-![JEM](https://github.com/chrissweet/JEM_CRS/blob/main/experiment_output/images/calibration_energy_NG_with_aug_train_b.png)
+![JEM](https://github.com/Crane-Stat-Analysis-Measurement-of-NN/JEM/blob/master/experiment_output/images/calibration_energy_NG_with_aug_train_b.png)
 
 ##### OOD
 px 0.5906, py 0.8834, pxg 0.8142
@@ -46,7 +46,7 @@ pxgrad with CFAR10, -0.18
 
 ##### Histogram
 SVHN (0.6146390335987447, 0.34793206682796207), CFAR10 (0.5247672311536231, 0.2903496373453785)
-![JEM](https://github.com/chrissweet/JEM_CRS/blob/main/experiment_output/images/Hist_energy_CFAR10_SVHN_energy_with_aug.png)
+![JEM](https://github.com/Crane-Stat-Analysis-Measurement-of-NN/JEM/blob/master/experiment_output/images/Hist_energy_CFAR10_SVHN_energy_with_aug.png)
 
 #### full_with-aug_x-ent
 ##### Info
