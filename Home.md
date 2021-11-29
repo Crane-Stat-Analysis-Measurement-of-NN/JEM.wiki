@@ -11,7 +11,7 @@ Welcome to the JEM_CRS wiki!
 7. Simplified full aug, abs energy, loss_acc_abs_energy.txt, energy_with_aug_abs
 
 ### Adversarial attacks
-![JEM](https://github.com/chrissweet/JEM_CRS/blob/main/experiment_output/images/adversarials.png)
+![JEM](https://github.com/Crane-Stat-Analysis-Measurement-of-NN/JEM/blob/master/experiment_output/images/adversarials.png)
 
 Baseline is ```with_aug```, JEM is ```full_with-aug_max-ent```, JEM-CRS is ```energy_with_aug```, JEM-CRS-abs is ```energy_with_aug_abs```.
 
