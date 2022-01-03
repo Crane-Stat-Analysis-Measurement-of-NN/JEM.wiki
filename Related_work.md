@@ -24,6 +24,10 @@ Further reading: This paper specifically warns against loss functions that make 
 
 Yann LeCun, Sumit Chopra, Raia Hadsell, M Ranzato, and F Huang. A tutorial on energy-based learning. Predicting structured data, 1(0), 2006.
 
+The second section is specifically on loss functions. It is neat to see that at this point the SotA was focused still on finding the normalization constant. It is important to note also that the SotA was focused on the average energy of the model and not the variance of the energy of the model.
+
+This paper also lists all the popular (at the time) loss functions and none do what we do.
+
 ## Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
 
 John Lafferty, Andrew McCallum, and Fernando Pereira. Conditional random fields: Probabilistic models for segmenting and labeling sequence data. In Proc. International Conference on Machine Learning (ICML), 2001.
