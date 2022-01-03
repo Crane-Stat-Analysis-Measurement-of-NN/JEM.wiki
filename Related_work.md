@@ -28,6 +28,12 @@ The second section is specifically on loss functions. It is neat to see that at 
 
 This paper also lists all the popular (at the time) loss functions and none do what we do.
 
+## On learning non-convergent short-run mcmc toward energy-based model.
+
+Erik Nijkamp, Song-Chun Zhu, and Ying Nian Wu. On learning non-convergent short-run mcmc toward energy-based model. arXiv preprint arXiv:1904.09770, 2019b.
+
+Closely related paper. It tries to do what the SGLD paper does but with MCMC sampling.
+
 ## Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
 
 John Lafferty, Andrew McCallum, and Fernando Pereira. Conditional random fields: Probabilistic models for segmenting and labeling sequence data. In Proc. International Conference on Machine Learning (ICML), 2001.
