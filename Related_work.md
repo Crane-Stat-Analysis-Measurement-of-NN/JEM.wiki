@@ -1,4 +1,4 @@
-# Your classifier is secretly an energy based model and you should treat it like one.
+## Your classifier is secretly an energy based model and you should treat it like one.
 
 W. Grathwohl, D. Duvenaud, K. Wang, J. Jacobsen, K. Swersky, and M. Norouzi. (2020). Your classifier is secretly an energy based model and you should treat it like one. arXiv:1912.03263v3
 
@@ -6,7 +6,7 @@ This is the paper that is most closely related to what we are doing. This paper 
 
 Our goal is match the results for this paper in terms of calibration, accuracy, and robustness while improving in terms of speed and stability.
 
-#  Loss Functions for Discriminative Training of Energy-Based Models. 
+##  Loss Functions for Discriminative Training of Energy-Based Models. 
 
 Yann LeCun and Fu Jie Huang. 2005. Loss Functions for Discriminative Training of Energy-Based Models. 
 
@@ -20,8 +20,11 @@ It does not appear that any of these loss functions discussed here match the one
 
 Further reading: This paper specifically warns against loss functions that make the energy constant for all inputs/outputs and refers to this as the "collapse problem."
 
+## A tutorial on energy-based learning.
 
-# Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
+Yann LeCun, Sumit Chopra, Raia Hadsell, M Ranzato, and F Huang. A tutorial on energy-based learning. Predicting structured data, 1(0), 2006.
+
+## Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
 
 John Lafferty, Andrew McCallum, and Fernando Pereira. Conditional random fields: Probabilistic models for segmenting and labeling sequence data. In Proc. International Conference on Machine Learning (ICML), 2001.
 
