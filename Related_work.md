@@ -34,6 +34,27 @@ Erik Nijkamp, Song-Chun Zhu, and Ying Nian Wu. On learning non-convergent short-
 
 Closely related paper. It tries to do what the SGLD paper does but with MCMC sampling.
 
+## On the anatomy of mcmc-based maximum likelihood learning of energy-based models.
+
+Erik Nijkamp, Mitch Hill, Tian Han, Song-Chun Zhu, and Ying Nian Wu. On the anatomy of mcmc-based maximum likelihood learning of energy-based models. arXiv preprint arXiv:1903.12370, 2019a.
+
+Another MCMC-based approach.
+
+## Implicit generation and generalization in energy-based models.
+
+Yilun Du and Igor Mordatch. Implicit generation and generalization in energy-based models. arXiv preprint arXiv:1903.08689, 2019.
+
+Uses a mix of SGLD and MCMC to sample the equation.
+
+Note: this paper has a very good summary of EBM and connects them to GAN. Also has good robustness results to think about/compare to.
+
+## A theory of generative convnet.
+
+Jianwen Xie, Yang Lu, Song-Chun Zhu, and Yingnian Wu. A theory of generative convnet. In
+International Conference on Machine Learning, pp. 2635–2644, 2016
+
+Another Langevin dynamics approach.
+
 ## Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
 
 John Lafferty, Andrew McCallum, and Fernando Pereira. Conditional random fields: Probabilistic models for segmenting and labeling sequence data. In Proc. International Conference on Machine Learning (ICML), 2001.
